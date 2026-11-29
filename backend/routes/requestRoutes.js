@@ -1,0 +1,11 @@
+const router = require("express").Router();
+const { createRequest, listRequests, getRequest, respondToRequest, updateRequestStatus, listResponses } = require("../controllers/requestController");
+const { protect, allowRoles } = require("../middleware/auth");
+router.use(protect);
+router.get("/", listRequests);
+router.get("/:id/responses", allowRoles("hospital", "admin"), listResponses);
+router.post("/", allowRoles("hospital"), createRequest);
+router.get("/:id", getRequest);
+router.post("/:id/respond", allowRoles("donor"), respondToRequest);
+router.patch("/:id/status", allowRoles("hospital", "admin"), updateRequestStatus);
+module.exports = router;

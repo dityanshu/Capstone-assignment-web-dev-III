@@ -1,0 +1,6 @@
+import { Link } from "react-router-dom";
+export default function Home() {
+ return <main><section className="hero"><div><span className="eyebrow">DONATE BLOOD · SAVE LIVES</span><h1>A small act.<br/><em>A lifetime of hope.</em></h1><p>Connect hospitals with eligible volunteer donors in their city. Every connection can make a difference.</p><div className="actions"><Link className="btn primary" to="/register">Become a donor</Link><Link className="btn secondary" to="/login">Sign in</Link></div></div><div className="hero-card"><div className="drop">♥</div><h3>Be someone's reason to smile.</h3><p>Register as a donor and keep your availability up to date.</p><div className="statline"><strong>8</strong><span>common blood groups</span></div></div></section>
+ <section className="features"><article><b>01</b><h3>Register</h3><p>Donors create a profile with blood group and city.</p></article><article><b>02</b><h3>Connect</h3><p>Hospitals post requests and matching online donors are alerted.</p></article><article><b>03</b><h3>Respond</h3><p>Donors can accept or decline; hospitals track responses.</p></article></section>
+ <p className="notice">Academic demonstration only. Donor matching is preliminary and is not medical clearance. A qualified blood bank must confirm eligibility and compatibility.</p></main>;
+}
